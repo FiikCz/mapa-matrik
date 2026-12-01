@@ -18,11 +18,25 @@
  },
  "points": [
   {
+   "scan": 39,
+   "type": "N",
+   "year": 1816,
+   "place": "Tečovice",
+   "by": "FiikCz"
+  },
+  {
    "scan": 91,
    "type": "N",
    "year": 1848,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1848,
+   "place": "Tečovice",
+   "by": "FiikCz"
   },
   {
    "scan": 158,
@@ -50,9 +64,23 @@
    "by": "FiikCz"
   },
   {
+   "scan": 194,
+   "type": "iN",
+   "letters": "M",
+   "place": "Tečovice",
+   "by": "FiikCz"
+  },
+  {
    "scan": 195,
    "type": "iN",
    "letters": "M",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 195,
+   "type": "iN",
+   "letters": "M",
+   "place": "Tečovice",
    "by": "FiikCz"
   }
  ],

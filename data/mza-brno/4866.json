@@ -11,6 +11,22 @@
  },
  "points": [
   {
+   "scan": 23,
+   "type": "O",
+   "year": 1847,
+   "year_to": 1852,
+   "place": "Ublo",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1854,
+   "year_to": 1857,
+   "place": "Ublo",
+   "by": "FiikCz"
+  },
+  {
    "scan": 25,
    "type": "O",
    "year": 1858,
@@ -18,15 +34,58 @@
    "by": "matriky-index"
   },
   {
+   "scan": 25,
+   "type": "O",
+   "year": 1858,
+   "place": "Ublo",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1838,
+   "year_to": 1841,
+   "place": "Pozděchov",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1842,
+   "year_to": 1846,
+   "place": "Pozděchov",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1846,
+   "year_to": 1850,
+   "place": "Pozděchov",
+   "by": "FiikCz"
+  },
+  {
    "scan": 33,
    "type": "O",
    "year": 1849,
    "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1850,
+   "year_to": 1858,
+   "place": "Pozděchov",
+   "by": "FiikCz"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
+   "date": "2026-12-01"
+  },
+  {
+   "by": "FiikCz",
    "date": "2026-12-01"
   }
  ]

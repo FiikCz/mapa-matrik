@@ -36,6 +36,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 324,
+   "type": "N",
+   "year": 1806,
+   "place": "Valašské Příkazy",
+   "by": "FiikCz"
+  },
+  {
    "scan": 325,
    "type": "N",
    "year": 1807,
@@ -50,11 +57,27 @@
    "by": "matriky-index"
   },
   {
+   "scan": 326,
+   "type": "N",
+   "year": 1809,
+   "year_to": 1811,
+   "place": "Valašské Příkazy",
+   "by": "FiikCz"
+  },
+  {
    "scan": 327,
    "type": "N",
    "year": 1811,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1812,
+   "place": "Valašské Příkazy",
+   "by": "FiikCz"
   },
   {
    "scan": 334,

@@ -16,11 +16,43 @@
    "year": 1841,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1841,
+   "place": "Malenovice",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1872,
+   "place": "Malenovice",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 135,
+   "type": "iO",
+   "letters": "M",
+   "place": "Malenovice",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 139,
+   "type": "iO",
+   "letters": "P",
+   "place": "Malenovice",
+   "by": "FiikCz"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
+   "date": "2026-12-01"
+  },
+  {
+   "by": "FiikCz",
    "date": "2026-12-01"
   }
  ]

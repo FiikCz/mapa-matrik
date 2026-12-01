@@ -18,6 +18,42 @@
  },
  "points": [
   {
+   "scan": 125,
+   "type": "N",
+   "year": 1843,
+   "place": "Provodov",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1846,
+   "place": "Provodov",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1848,
+   "place": "Provodov",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1849,
+   "place": "Provodov",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1849,
+   "year_to": 1850,
+   "place": "Provodov",
+   "by": "FiikCz"
+  },
+  {
    "scan": 148,
    "type": "N",
    "year": 1850,
@@ -66,6 +102,27 @@
    "scan": 242,
    "type": "N",
    "year": 1874,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 265,
+   "type": "iN",
+   "letters": "M",
+   "place": "Provodov",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 268,
+   "type": "iN",
+   "letters": "P",
+   "place": "Provodov",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 272,
+   "type": "iN",
+   "letters": "T",
+   "place": "Provodov",
    "by": "FiikCz"
   }
  ],
