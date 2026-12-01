@@ -16,11 +16,43 @@
    "year": 1820,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1820,
+   "place": "Malenovice",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1837,
+   "place": "Malenovice",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1837,
+   "place": "Malenovice",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 319,
+   "type": "iN",
+   "letters": "M",
+   "place": "Malenovice",
+   "by": "FiikCz"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
+   "date": "2026-12-01"
+  },
+  {
+   "by": "FiikCz",
    "date": "2026-12-01"
   }
  ]
