@@ -45,11 +45,45 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 10,
+   "type": "Z",
+   "year": 1838,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1838,
+   "months": "II–IV",
+   "by": "FiikCz"
+  },
+  {
    "scan": 35,
    "type": "Z",
    "year": 1842,
    "months": "II",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1842,
+   "months": "I–IV",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1842,
+   "months": "IV–V",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1844,
+   "months": "I",
+   "by": "FiikCz"
   },
   {
    "scan": 44,
@@ -63,6 +97,13 @@
    "type": "Z",
    "year": 1845,
    "months": "III",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1845,
+   "months": "IV",
    "by": "FiikCz"
   },
   {
@@ -91,6 +132,18 @@
    "type": "Z",
    "year": 1847,
    "months": "VI–VIII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1847,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1847,
    "by": "FiikCz"
   },
   {
@@ -186,6 +239,13 @@
    "by": "FiikCz"
   },
   {
+   "scan": 96,
+   "type": "Z",
+   "year": 1854,
+   "months": "XII",
+   "by": "FiikCz"
+  },
+  {
    "scan": 98,
    "type": "Z",
    "year": 1855,
@@ -199,9 +259,30 @@
    "by": "FiikCz"
   },
   {
+   "scan": 119,
+   "type": "Z",
+   "year": 1859,
+   "months": "I–III",
+   "by": "FiikCz"
+  },
+  {
    "scan": 123,
    "type": "Z",
    "year": 1859,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1860,
+   "months": "III",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1860,
+   "months": "III",
    "by": "FiikCz"
   },
   {
@@ -254,10 +335,40 @@
    "by": "matriky-index"
   },
   {
+   "scan": 183,
+   "type": "iZ",
+   "letters": "H",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 184,
+   "type": "iZ",
+   "letters": "H",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 185,
+   "type": "iZ",
+   "letters": "J",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 187,
+   "type": "iZ",
+   "letters": "K",
+   "by": "FiikCz"
+  },
+  {
    "scan": 187,
    "type": "iZ",
    "year": 1834,
    "year_to": 1856,
+   "letters": "K",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 188,
+   "type": "iZ",
    "letters": "K",
    "by": "FiikCz"
   },
@@ -374,6 +485,30 @@
    "scan": 204,
    "type": "iZ",
    "letters": "U/V",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 205,
+   "type": "iZ",
+   "letters": "W",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 206,
+   "type": "iZ",
+   "letters": "W",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 208,
+   "type": "iZ",
+   "letters": "Z",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 209,
+   "type": "iZ",
+   "letters": "Z",
    "by": "FiikCz"
   }
  ],

@@ -25,12 +25,25 @@
    "by": "FiikCz"
   },
   {
+   "scan": 5,
+   "type": "Z",
+   "year": 1869,
+   "by": "FiikCz"
+  },
+  {
    "scan": 9,
    "type": "Z",
    "year": 1870,
    "months": "I–II",
    "page": "16–17",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1870,
+   "months": "V",
+   "by": "FiikCz"
   },
   {
    "scan": 17,
@@ -49,6 +62,20 @@
    "by": "strbackatomas"
   },
   {
+   "scan": 18,
+   "type": "Z",
+   "year": 1872,
+   "months": "I–II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1872,
+   "months": "XII",
+   "by": "FiikCz"
+  },
+  {
    "scan": 24,
    "type": "Z",
    "year": 1872,
@@ -60,6 +87,18 @@
    "year": 1874,
    "months": "II",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1874,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1875,
+   "by": "FiikCz"
   },
   {
    "scan": 48,
@@ -75,6 +114,27 @@
    "by": "FiikCz"
   },
   {
+   "scan": 79,
+   "type": "Z",
+   "year": 1880,
+   "months": "XII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1881,
+   "months": "I–II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1881,
+   "months": "III",
+   "by": "FiikCz"
+  },
+  {
    "scan": 87,
    "type": "Z",
    "year": 1882,
@@ -86,6 +146,32 @@
    "type": "Z",
    "year": 1882,
    "months": "X",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1883,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1884,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1884,
+   "months": "III",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1886,
+   "months": "XI",
    "by": "FiikCz"
   },
   {
@@ -114,6 +200,20 @@
    "type": "Z",
    "year": 1888,
    "months": "IV",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1889,
+   "months": "I",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1889,
+   "months": "I–II",
    "by": "FiikCz"
   },
   {

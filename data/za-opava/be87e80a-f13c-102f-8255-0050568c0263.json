@@ -200,6 +200,14 @@
   {
    "scan": 25,
    "type": "N",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "XI–I",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 25,
+   "type": "N",
    "year": 1773,
    "months": "V",
    "by": "strbackatomas"
@@ -492,6 +500,12 @@
    "scan": 211,
    "type": "iN",
    "letters": "P",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 212,
+   "type": "iN",
+   "letters": "R",
    "by": "FiikCz"
   },
   {
