@@ -19,6 +19,12 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "Z",
+   "year": 1932,
+   "by": "FiikCz"
+  },
+  {
    "scan": 6,
    "type": "Z",
    "year": 1932,
@@ -64,6 +70,19 @@
    "months": "VIII",
    "page": "str. 48–49",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1937,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1937,
+   "months": "III",
+   "by": "FiikCz"
   },
   {
    "scan": 38,
@@ -113,6 +132,25 @@
    "type": "Z",
    "year": 1945,
    "months": "I",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1945,
+   "months": "I",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 148,
+   "type": "iZ",
+   "letters": "K",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 149,
+   "type": "iZ",
+   "letters": "K",
    "by": "FiikCz"
   },
   {
