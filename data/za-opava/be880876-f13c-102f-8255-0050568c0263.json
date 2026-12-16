@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be880876-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be880876-f13c-102f-8255-0050568c0263",
+ "signature": "Vs IX 3",
+ "parish": "Velké Karlovice",
+ "district": "Vsetín",
+ "places": [
+  "Velké Karlovice"
+ ],
+ "place_codes": {
+  "Velké Karlovice": 179019
+ },
+ "records": {
+  "N": "1829–1857",
+  "iN": "1829–1857"
+ },
+ "scans": 306,
+ "notes": [
+  "Rejstřík na konci knihy (sn. ~285–306) je po písmenech a uvnitř písmene po letech; písmeno K sn. 293–294, T sn. 303."
+ ],
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1831,
+   "months": "VII–X",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1831,
+   "months": "X–XII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1832,
+   "months": "XII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1834,
+   "months": "I–II",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1834,
+   "months": "III–IV",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1834,
+   "months": "V–VI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1834,
+   "months": "VII–IX",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1834,
+   "months": "IX–XI",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1834,
+   "year_to": 1835,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1835,
+   "months": "I–III",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1846,
+   "months": "X–XII",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 293,
+   "type": "iN",
+   "letters": "K",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 294,
+   "type": "iN",
+   "letters": "K",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 303,
+   "type": "iN",
+   "letters": "T",
+   "by": "FiikCz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "FiikCz",
+   "date": "2026-12-16"
+  }
+ ]
+}

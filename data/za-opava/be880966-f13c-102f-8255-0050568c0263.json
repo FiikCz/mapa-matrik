@@ -72,9 +72,47 @@
   {
    "scan": 60,
    "type": "O",
+   "year": 1832,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 60,
+   "type": "O",
    "year": 1833,
    "page": "176–177",
    "by": "strbackatomas"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1834,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1836,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1836,
+   "year_to": 1837,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1837,
+   "by": "FiikCz"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1838,
+   "by": "FiikCz"
   },
   {
    "scan": 79,
@@ -93,6 +131,18 @@
    "scan": 137,
    "type": "iO",
    "letters": "O",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 139,
+   "type": "iO",
+   "letters": "T",
+   "by": "FiikCz"
+  },
+  {
+   "scan": 143,
+   "type": "iO",
+   "letters": "T",
    "by": "FiikCz"
   }
  ],
